@@ -46,11 +46,11 @@
 ### :zap: Recent GitHub Activity
   
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#457](https://github.com/csete/gpredict/pull/457) in [csete/gpredict](https://github.com/csete/gpredict)
-2. 💪 Opened PR [#457](https://github.com/csete/gpredict/pull/457) in [csete/gpredict](https://github.com/csete/gpredict)
-3. 🗣 Commented on [#14465](https://github.com/signalapp/Signal-Android/issues/14465#issuecomment-7455194853) in [signalapp/Signal-Android](https://github.com/signalapp/Signal-Android)
-4. 🗣 Commented on [#14465](https://github.com/signalapp/Signal-Android/issues/14465#issuecomment-7440358356) in [signalapp/Signal-Android](https://github.com/signalapp/Signal-Android)
-5. 🗣 Commented on [#14465](https://github.com/signalapp/Signal-Android/issues/14465#issuecomment-7421663616) in [signalapp/Signal-Android](https://github.com/signalapp/Signal-Android)
+1. 🗣 Commented on [#355](https://github.com/usetrmnl/larapaper/issues/355#issuecomment-8008197693) in [usetrmnl/larapaper](https://github.com/usetrmnl/larapaper)
+2. 🎉 Merged PR [#457](https://github.com/csete/gpredict/pull/457) in [csete/gpredict](https://github.com/csete/gpredict)
+3. 💪 Opened PR [#457](https://github.com/csete/gpredict/pull/457) in [csete/gpredict](https://github.com/csete/gpredict)
+4. 🗣 Commented on [#14465](https://github.com/signalapp/Signal-Android/issues/14465#issuecomment-7455194853) in [signalapp/Signal-Android](https://github.com/signalapp/Signal-Android)
+5. 🗣 Commented on [#14465](https://github.com/signalapp/Signal-Android/issues/14465#issuecomment-7440358356) in [signalapp/Signal-Android](https://github.com/signalapp/Signal-Android)
 <!--END_SECTION:activity-->
 
 ### :zap: GitHub Stats
