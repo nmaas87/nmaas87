@@ -46,11 +46,11 @@
 ### :zap: Recent GitHub Activity
   
 <!--START_SECTION:activity-->
-1. ❗ Opened issue [#2626](https://github.com/bulwarkmail/webmail/issues/2626) in [bulwarkmail/webmail](https://github.com/bulwarkmail/webmail)
-2. ℹ️ Labeled issue [#2626](https://github.com/bulwarkmail/webmail/issues/2626) in [bulwarkmail/webmail](https://github.com/bulwarkmail/webmail)
-3. 🗣 Commented on [#355](https://github.com/usetrmnl/larapaper/issues/355#issuecomment-8008197693) in [usetrmnl/larapaper](https://github.com/usetrmnl/larapaper)
-4. 🎉 Merged PR [#457](https://github.com/csete/gpredict/pull/457) in [csete/gpredict](https://github.com/csete/gpredict)
-5. 💪 Opened PR [#457](https://github.com/csete/gpredict/pull/457) in [csete/gpredict](https://github.com/csete/gpredict)
+1. ❗ Opened issue [#1177](https://github.com/RTLPlayground/firmware/issues/1177) in [RTLPlayground/firmware](https://github.com/RTLPlayground/firmware)
+2. ❗ Opened issue [#2626](https://github.com/bulwarkmail/webmail/issues/2626) in [bulwarkmail/webmail](https://github.com/bulwarkmail/webmail)
+3. ℹ️ Labeled issue [#2626](https://github.com/bulwarkmail/webmail/issues/2626) in [bulwarkmail/webmail](https://github.com/bulwarkmail/webmail)
+4. 🗣 Commented on [#355](https://github.com/usetrmnl/larapaper/issues/355#issuecomment-8008197693) in [usetrmnl/larapaper](https://github.com/usetrmnl/larapaper)
+5. 🎉 Merged PR [#457](https://github.com/csete/gpredict/pull/457) in [csete/gpredict](https://github.com/csete/gpredict)
 <!--END_SECTION:activity-->
 
 ### :zap: GitHub Stats
