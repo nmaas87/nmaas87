@@ -32,11 +32,11 @@
 ### 📕 Latest Blog Posts
 
 <!-- BLOG-POST-LIST:START -->
+- [Hugos Workflow](https://www.nico-maas.de/posts/2026-12-29-hugo-workflow/)
 - [HORACO ZX-SWTG124AS to RTLPlayground](https://www.nico-maas.de/posts/2026-12-29-horaco-zx-swtg124as-to-rtlplayground/)
 - [Goodbye WordPress!](https://www.nico-maas.de/posts/2026-11-08-goodbye-wordpress/)
 - [[PiAndMore] apex Mk.2/Mk.3 on DLR MAPHEUS 10 Presentation](https://www.nico-maas.de/posts/2026-09-26-piandmore-apex-mk-2-mk-3-on-dlr-mapheus-10-presentation/)
 - [[PiAndMore] Raspberry Pi Introduction Presentation](https://www.nico-maas.de/posts/2026-09-26-piandmore-raspberry-pi-introduction-presentation-6/)
-- [[openBF511] Reverse Engineering a Omron BF511 scale](https://www.nico-maas.de/posts/2026-05-21-openbf511-reverse-engineering-a-omron-bf511-scale/)
 <!-- BLOG-POST-LIST:END -->
 
 ➡️ [more blog posts...](https://www.nico-maas.de)
